@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Daily Tasks - Organize and manage your daily tasks.">
+    <title>My Daily Tasks | Todo Application</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day, one task at a time.</p>
+    </header>
+
+
+
+    <main>
+
+
+        <section aria-labelledby="add-task-heading">
+
+            <h2 id="add-task-heading">Add a New Task</h2>
+
+            <form action="#" method="get">
+
+                <!-- Task Title -->
+                <div>
+                    <label for="task-title">Task Title:</label>
+                    <input type="text" id="task-title" name="task-title" placeholder="Enter your task" required>
+                </div>
+
+                <!-- Due Date -->
+                <div>
+                    <label for="due-date">Due Date:</label>
+                    <input type="date" id="due-date" name="due-date" required>
+                </div>
+
+                <!-- Priority -->
+                <div>
+                    <label for="priority">Priority:</label>
+
+                    <select id="priority" name="priority" required>
+                        <option value="">Select Priority</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+
+                <!-- Add Task Button -->
+                <button type="button">Add Task</button>
+
+            </form>
+
+        </section>
+
+
+
+        <section aria-labelledby="filter-heading">
+
+            <h2 id="filter-heading">Filter Tasks</h2>
+
+            <nav aria-label="Task filters">
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </nav>
+
+        </section>
+
+
+
+        <section aria-labelledby="task-list-heading">
+
+            <h2 id="task-list-heading">My Task List</h2>
+
+            <ul>
+
+
+                <li class="completed">
+                    <input type="checkbox" id="task-1" checked>
+
+                    <label for="task-1">
+                        Review project requirements
+                    </label>
+
+                    <span class="priority medium">Medium</span>
+                    <time datetime="2026-12-29">December 29, 2026</time>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+
+
+                <li>
+                    <input type="checkbox" id="task-2">
+
+                    <label for="task-2">
+                        Complete Laravel assignment
+                    </label>
+
+                    <span class="priority high">High</span>
+                    <time datetime="2026-12-30">December 30, 2026</time>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+
+
+                <li>
+                    <input type="checkbox" id="task-3">
+
+                    <label for="task-3">
+                        Read JavaScript notes
+                    </label>
+
+                    <span class="priority low">Low</span>
+                    <time datetime="2026-12-30">December 30, 2026</time>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+
+
+                <li>
+                    <input type="checkbox" id="task-4">
+
+                    <label for="task-4">
+                        Prepare weekly report
+                    </label>
+
+                    <span class="priority medium">Medium</span>
+                    <time datetime="2026-12-31">December 31, 2026</time>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+
+
+                <li>
+                    <input type="checkbox" id="task-5">
+
+                    <label for="task-5">
+                        Push project code to GitHub
+                    </label>
+
+                    <span class="priority high">High</span>
+                    <time datetime="2027-01-01">January 1, 2027</time>
+
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+
+    <footer>
+        <p>&copy; 2026 My Daily Tasks. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
